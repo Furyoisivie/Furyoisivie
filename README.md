@@ -36,9 +36,7 @@
 <img src="assets/title-commits.svg" width="100%" alt="05 Journal de commits : Une année à construire.">
 <img src="assets/contribution-snake.svg" width="100%" alt="Serpent animé qui mange mes vraies contributions GitHub publiques de l'année, avec total, jours actifs, plus longue série et jour le plus chargé. Régénéré chaque jour.">
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Furyoisivie&show_icons=true&hide_rank=true&hide_border=true&border_radius=16&bg_color=0B1220&title_color=BFDBFE&text_color=94A3B8&icon_color=60A5FA&custom_title=GitHub%20en%20bref" width="400" alt="Statistiques GitHub de Furyoisivie">
-</p>
+<img src="assets/github-stats.svg" width="100%" alt="Statistiques GitHub publiques : dépôts, étoiles, commits des 12 derniers mois, pull requests, issues, contributions, et derniers dépôts publics. Régénéré chaque jour.">
 
 <img src="assets/title-certifications.svg" width="100%" alt="06 Certifications : Trois certifications, vérifiées.">
 <img src="assets/certifications.svg" width="100%" alt="Certifications : MathWorks Calculations with Vectors and Matrices, MathWorks Machine Learning Onramp, Anthropic Claude Code 101 (07.2026).">
