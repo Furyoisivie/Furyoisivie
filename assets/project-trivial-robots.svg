@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-labelledby="p4-t">
+  <title id="p4-t">Trivial Robots : un Trivial Pursuit grandeur nature joué avec 6 robots ESP32.</title>
+  <defs>
+    <linearGradient id="p4-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#070B14"/>
+    </linearGradient>
+    <radialGradient id="p4-glow" cx="82%" cy="30%" r="55%">
+      <stop offset="0" stop-color="#1D4ED8" stop-opacity=".7"/><stop offset="1" stop-color="#1E3A6B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="p4-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#60A5FA" stroke-opacity=".07"/>
+    </pattern>
+    <filter id="p4-glowf" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="p4-clip"><rect width="1200" height="370" rx="18"/></clipPath>
+    <linearGradient id="p4-trace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F1F5F9"/><stop offset=".45" stop-color="#BFDBFE"/><stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .p4-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .p4-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .p4-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .p4-in { animation: p4-in 1.2s cubic-bezier(.16,1,.3,1) both; }
+    .p4-d1 { animation-delay: .15s; } .p4-d2 { animation-delay: .4s; }
+    .p4-chip { animation: p4-chip .7s cubic-bezier(.34,1.56,.64,1) both; }
+    @keyframes p4-chip { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .p4-draw { stroke-dasharray: 600; stroke-dashoffset: 600; animation: p4-draw 2s cubic-bezier(.65,0,.35,1) .5s forwards; }
+    @keyframes p4-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes p4-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .p4-in, .p4-chip { animation: none; } .p4-draw { animation: none; stroke-dashoffset: 0; } }
+    .p4-trace { stroke-dasharray: 564 3136; stroke-dashoffset: 3700; animation: p4-trace 7s linear infinite; }
+    @keyframes p4-trace { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .p4-trace { display: none; } }
+  </style>
+  <g clip-path="url(#p4-clip)">
+    <rect width="1200" height="370" fill="url(#p4-bg)"/>
+    <rect x="720" width="480" height="370" fill="url(#p4-grid)"/>
+    <rect width="1200" height="370" fill="url(#p4-glow)"/>
+    <g class="p4-in p4-d1">
+      <text class="p4-mono" x="56" y="62" font-size="12" letter-spacing="2.6" fill="#60A5FA">04 · ROBOTIQUE · JEU · ESTIA 3A</text>
+      <text class="p4-serif" x="54" y="126" font-size="52" font-weight="300" letter-spacing="-1.5" fill="#F1F5F9">Trivial Robots</text>
+      <text class="p4-sans" x="56" y="166" font-size="17" fill="#94A3B8">Un Trivial Pursuit grandeur nature joué avec 6 robots ESP32.</text>
+      <text class="p4-mono" x="56" y="200" font-size="12.5" fill="#BFDBFE"><tspan fill="#60A5FA">CONÇU ›</tspan> tablette Android → ESP32 maître (WebSocket) → robots en ESP-NOW, flash OTA</text>
+      <line class="p4-draw" x1="56" y1="226" x2="680" y2="226" stroke="#60A5FA" stroke-opacity=".3"/>
+    <g transform="translate(56 266)"><text class="p4-serif" font-size="34" font-weight="300" fill="#F1F5F9">6</text><text class="p4-sans" y="24" font-size="12.5" fill="#94A3B8">robots pilotés en temps réel</text></g>
+    <g transform="translate(261 266)"><text class="p4-serif" font-size="34" font-weight="300" fill="#F1F5F9">ESP-NOW</text><text class="p4-sans" y="24" font-size="12.5" fill="#94A3B8">radio avec ACK + heartbeat</text></g>
+    <g transform="translate(466 266)"><text class="p4-serif" font-size="34" font-weight="300" fill="#F1F5F9">OTA</text><text class="p4-sans" y="24" font-size="12.5" fill="#94A3B8">mise à jour sans fil</text></g>
+      <g class="p4-chip" style="animation-delay:1.00s"><rect x="56" y="314" width="56" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p4-mono" x="84" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">ESP32</text></g><g class="p4-chip" style="animation-delay:1.12s"><rect x="120" y="314" width="93" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p4-mono" x="166.5" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">PlatformIO</text></g><g class="p4-chip" style="animation-delay:1.24s"><rect x="221" y="314" width="71" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p4-mono" x="256.5" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">ESP-NOW</text></g><g class="p4-chip" style="animation-delay:1.36s"><rect x="300" y="314" width="86" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p4-mono" x="343" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">WebSocket</text></g><g class="p4-chip" style="animation-delay:1.48s"><rect x="394" y="314" width="93" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p4-mono" x="440.5" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">TypeScript</text></g><g class="p4-chip" style="animation-delay:1.60s"><rect x="495" y="314" width="71" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p4-mono" x="530.5" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">Android</text></g>
+    </g>
+    <g class="p4-in p4-d2"><g transform="translate(0 35)">
+      <g transform="translate(780 20)">
+        <rect x="0" y="60" width="64" height="96" rx="9" fill="#0B1220" stroke="#60A5FA" stroke-opacity=".6"/><text class="p4-mono" x="32" y="112" text-anchor="middle" font-size="10" fill="#F1F5F9">APK</text>
+        <path d="M64 108 H110" stroke="#60A5FA" stroke-opacity=".5" stroke-dasharray="4 4"/>
+        <circle cx="122" cy="108" r="12" fill="#1E3A6B" stroke="#BFDBFE"/>
+        <path d="M134 108 H150" stroke="#BFDBFE" stroke-opacity=".6"/>
+        <rect x="150" y="20" width="30" height="30" rx="5" fill="#10213D" stroke="#60A5FA" stroke-opacity=".3"/><rect x="184" y="20" width="30" height="30" rx="5" fill="#18304F" stroke="#60A5FA" stroke-opacity=".3"/><rect x="218" y="20" width="30" height="30" rx="5" fill="#1E3A6B" stroke="#60A5FA" stroke-opacity=".3"/><rect x="252" y="20" width="30" height="30" rx="5" fill="#10213D" stroke="#60A5FA" stroke-opacity=".3"/><rect x="286" y="20" width="30" height="30" rx="5" fill="#18304F" stroke="#60A5FA" stroke-opacity=".3"/><rect x="320" y="20" width="30" height="30" rx="5" fill="#1E3A6B" stroke="#60A5FA" stroke-opacity=".3"/><rect x="150" y="54" width="30" height="30" rx="5" fill="#18304F" stroke="#60A5FA" stroke-opacity=".3"/><rect x="184" y="54" width="30" height="30" rx="5" fill="#1E3A6B" stroke="#60A5FA" stroke-opacity=".3"/><rect x="218" y="54" width="30" height="30" rx="5" fill="#10213D" stroke="#60A5FA" stroke-opacity=".3"/><rect x="252" y="54" width="30" height="30" rx="5" fill="#18304F" stroke="#60A5FA" stroke-opacity=".3"/><rect x="286" y="54" width="30" height="30" rx="5" fill="#1E3A6B" stroke="#60A5FA" stroke-opacity=".3"/><rect x="320" y="54" width="30" height="30" rx="5" fill="#10213D" stroke="#60A5FA" stroke-opacity=".3"/><rect x="150" y="88" width="30" height="30" rx="5" fill="#1E3A6B" stroke="#60A5FA" stroke-opacity=".3"/><rect x="184" y="88" width="30" height="30" rx="5" fill="#10213D" stroke="#60A5FA" stroke-opacity=".3"/><rect x="218" y="88" width="30" height="30" rx="5" fill="#18304F" stroke="#60A5FA" stroke-opacity=".3"/><rect x="252" y="88" width="30" height="30" rx="5" fill="#1E3A6B" stroke="#60A5FA" stroke-opacity=".3"/><rect x="286" y="88" width="30" height="30" rx="5" fill="#10213D" stroke="#60A5FA" stroke-opacity=".3"/><rect x="320" y="88" width="30" height="30" rx="5" fill="#18304F" stroke="#60A5FA" stroke-opacity=".3"/><rect x="150" y="122" width="30" height="30" rx="5" fill="#10213D" stroke="#60A5FA" stroke-opacity=".3"/><rect x="184" y="122" width="30" height="30" rx="5" fill="#18304F" stroke="#60A5FA" stroke-opacity=".3"/><rect x="218" y="122" width="30" height="30" rx="5" fill="#1E3A6B" stroke="#60A5FA" stroke-opacity=".3"/><rect x="252" y="122" width="30" height="30" rx="5" fill="#10213D" stroke="#60A5FA" stroke-opacity=".3"/><rect x="286" y="122" width="30" height="30" rx="5" fill="#18304F" stroke="#60A5FA" stroke-opacity=".3"/><rect x="320" y="122" width="30" height="30" rx="5" fill="#1E3A6B" stroke="#60A5FA" stroke-opacity=".3"/><rect x="150" y="156" width="30" height="30" rx="5" fill="#18304F" stroke="#60A5FA" stroke-opacity=".3"/><rect x="184" y="156" width="30" height="30" rx="5" fill="#1E3A6B" stroke="#60A5FA" stroke-opacity=".3"/><rect x="218" y="156" width="30" height="30" rx="5" fill="#10213D" stroke="#60A5FA" stroke-opacity=".3"/><rect x="252" y="156" width="30" height="30" rx="5" fill="#18304F" stroke="#60A5FA" stroke-opacity=".3"/><rect x="286" y="156" width="30" height="30" rx="5" fill="#1E3A6B" stroke="#60A5FA" stroke-opacity=".3"/><rect x="320" y="156" width="30" height="30" rx="5" fill="#10213D" stroke="#60A5FA" stroke-opacity=".3"/><circle cx="165" cy="35" r="8" fill="#F1F5F9" fill-opacity=".9"/><circle cx="233" cy="69" r="8" fill="#F1F5F9" fill-opacity=".9"/><circle cx="301" cy="35" r="8" fill="#F1F5F9" fill-opacity=".9"/><circle cx="199" cy="137" r="8" fill="#F1F5F9" fill-opacity=".9"/><circle cx="267" cy="171" r="8" fill="#F1F5F9" fill-opacity=".9"/>
+        <circle r="8" fill="#BFDBFE" filter="url(#p4-glowf)"><animateMotion dur="4s" repeatCount="indefinite" calcMode="discrete" keyPoints="0;.25;.5;.75;1" keyTimes="0;.25;.5;.75;1" path="M335 171 V137 V103 H301 V69"/></circle>
+        <text class="p4-mono" x="80" y="96" text-anchor="middle" font-size="9" fill="#94A3B8">WS</text>
+        <text class="p4-mono" x="0" y="246" font-size="10.5" letter-spacing="1.5" fill="#94A3B8">TABLETTE → ESP32 MAÎTRE → ESP-NOW → 6 ROBOTS</text>
+      </g>
+    </g></g>
+    <rect x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="#60A5FA" stroke-opacity=".2"/>
+    <rect class="p4-trace" style="animation-delay:-5.1s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#p4-trace)" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>

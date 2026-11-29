@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 370" width="1200" height="370" role="img" aria-labelledby="p1-t">
+  <title id="p1-t">Robot de nettoyage embarqué : un PCB STM32G431 conçu pour l'industrialisation.</title>
+  <defs>
+    <linearGradient id="p1-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#070B14"/>
+    </linearGradient>
+    <radialGradient id="p1-glow" cx="82%" cy="30%" r="55%">
+      <stop offset="0" stop-color="#1D4ED8" stop-opacity=".7"/><stop offset="1" stop-color="#1E3A6B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="p1-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#60A5FA" stroke-opacity=".07"/>
+    </pattern>
+    <filter id="p1-glowf" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="p1-clip"><rect width="1200" height="370" rx="18"/></clipPath>
+    <linearGradient id="p1-trace" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F1F5F9"/><stop offset=".45" stop-color="#BFDBFE"/><stop offset="1" stop-color="#60A5FA" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .p1-serif { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; }
+    .p1-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+    .p1-sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .p1-in { animation: p1-in 1.2s cubic-bezier(.16,1,.3,1) both; }
+    .p1-d1 { animation-delay: .15s; } .p1-d2 { animation-delay: .4s; }
+    .p1-chip { animation: p1-chip .7s cubic-bezier(.34,1.56,.64,1) both; }
+    @keyframes p1-chip { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+    .p1-draw { stroke-dasharray: 600; stroke-dashoffset: 600; animation: p1-draw 2s cubic-bezier(.65,0,.35,1) .5s forwards; }
+    @keyframes p1-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @keyframes p1-draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .p1-in, .p1-chip { animation: none; } .p1-draw { animation: none; stroke-dashoffset: 0; } }
+    .p1-trace { stroke-dasharray: 564 3136; stroke-dashoffset: 3700; animation: p1-trace 7s linear infinite; }
+    @keyframes p1-trace { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) { .p1-trace { display: none; } }
+  </style>
+  <g clip-path="url(#p1-clip)">
+    <rect width="1200" height="370" fill="url(#p1-bg)"/>
+    <rect x="720" width="480" height="370" fill="url(#p1-grid)"/>
+    <rect width="1200" height="370" fill="url(#p1-glow)"/>
+    <g class="p1-in p1-d1">
+      <text class="p1-mono" x="56" y="62" font-size="12" letter-spacing="2.6" fill="#60A5FA">01 · ROBOTIQUE · PCB · SALFORD · 2026–2027</text>
+      <text class="p1-serif" x="54" y="126" font-size="52" font-weight="300" letter-spacing="-1.5" fill="#F1F5F9">Robot de nettoyage</text>
+      <text class="p1-sans" x="56" y="166" font-size="17" fill="#94A3B8">Un robot de nettoyage pensé pour l'industrialisation, pas pour la démo.</text>
+      <text class="p1-mono" x="56" y="200" font-size="12.5" fill="#BFDBFE"><tspan fill="#60A5FA">CONÇU ›</tspan> PCB KiCad chip-down autour d'un STM32G431, chargeur intégré, odométrie IMU</text>
+      <line class="p1-draw" x1="56" y1="226" x2="680" y2="226" stroke="#60A5FA" stroke-opacity=".3"/>
+    <g transform="translate(56 266)"><text class="p1-serif" font-size="34" font-weight="300" fill="#F1F5F9">0</text><text class="p1-sans" y="24" font-size="12.5" fill="#94A3B8">carte de dev : tout est sur le PCB</text></g>
+    <g transform="translate(261 266)"><text class="p1-serif" font-size="34" font-weight="300" fill="#F1F5F9">12 V</text><text class="p1-sans" y="24" font-size="12.5" fill="#94A3B8">moteurs à codeurs</text></g>
+    <g transform="translate(466 266)"><text class="p1-serif" font-size="34" font-weight="300" fill="#F1F5F9">IMU</text><text class="p1-sans" y="24" font-size="12.5" fill="#94A3B8">odométrie embarquée</text></g>
+      <g class="p1-chip" style="animation-delay:1.00s"><rect x="56" y="314" width="86" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p1-mono" x="99" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">STM32G431</text></g><g class="p1-chip" style="animation-delay:1.12s"><rect x="150" y="314" width="56" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p1-mono" x="178" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">KiCad</text></g><g class="p1-chip" style="animation-delay:1.24s"><rect x="214" y="314" width="42" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p1-mono" x="235" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">IMU</text></g><g class="p1-chip" style="animation-delay:1.36s"><rect x="264" y="314" width="71" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p1-mono" x="299.5" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">Codeurs</text></g><g class="p1-chip" style="animation-delay:1.48s"><rect x="343" y="314" width="86" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p1-mono" x="386" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">Chip-down</text></g><g class="p1-chip" style="animation-delay:1.60s"><rect x="437" y="314" width="195" height="26" rx="13" fill="#10213D" stroke="#60A5FA" stroke-opacity=".35"/><text class="p1-mono" x="534.5" y="331" text-anchor="middle" font-size="11.5" fill="#BFDBFE">Responsable électronique</text></g>
+    </g>
+    <g class="p1-in p1-d2"><g transform="translate(0 35)">
+      <g transform="translate(790 20)">
+        <rect width="360" height="210" rx="14" fill="#10213D" stroke="#60A5FA" stroke-opacity=".45"/>
+        <g fill="none" stroke="#60A5FA" stroke-opacity=".5"><circle cx="18" cy="18" r="6"/><circle cx="342" cy="18" r="6"/><circle cx="18" cy="192" r="6"/><circle cx="342" cy="192" r="6"/></g>
+        <g fill="none" stroke="#60A5FA" stroke-opacity=".55" stroke-width="1.5">
+          <path id="p1-t1" d="M136 82 H96 V58 H82"/><path d="M136 118 H96 V150 H90"/>
+          <path d="M224 82 H262 V52 H272"/><path d="M224 118 H262 V150 H272"/>
+        </g>
+        <path class="p1-draw" d="M224 94 H300 V182 H60 V150" fill="none" stroke="#BFDBFE" stroke-opacity=".6"/>
+        <rect x="140" y="70" width="80" height="70" rx="6" fill="#18304F" stroke="#BFDBFE"/><rect x="150" y="62" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="150" y="140" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="162" y="62" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="162" y="140" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="174" y="62" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="174" y="140" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="186" y="62" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="186" y="140" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="198" y="62" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="198" y="140" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="210" y="62" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="210" y="140" width="5" height="8" fill="#60A5FA" fill-opacity=".6"/><rect x="132" y="80" width="8" height="5" fill="#60A5FA" fill-opacity=".6"/><rect x="220" y="80" width="8" height="5" fill="#60A5FA" fill-opacity=".6"/><rect x="132" y="92" width="8" height="5" fill="#60A5FA" fill-opacity=".6"/><rect x="220" y="92" width="8" height="5" fill="#60A5FA" fill-opacity=".6"/><rect x="132" y="104" width="8" height="5" fill="#60A5FA" fill-opacity=".6"/><rect x="220" y="104" width="8" height="5" fill="#60A5FA" fill-opacity=".6"/><rect x="132" y="116" width="8" height="5" fill="#60A5FA" fill-opacity=".6"/><rect x="220" y="116" width="8" height="5" fill="#60A5FA" fill-opacity=".6"/><rect x="132" y="128" width="8" height="5" fill="#60A5FA" fill-opacity=".6"/><rect x="220" y="128" width="8" height="5" fill="#60A5FA" fill-opacity=".6"/>
+        <text class="p1-mono" x="180" y="102" text-anchor="middle" font-size="12" fill="#F1F5F9">STM32</text>
+        <text class="p1-mono" x="180" y="118" text-anchor="middle" font-size="10" fill="#BFDBFE">G431</text>
+        <rect x="30" y="40" width="52" height="34" rx="5" fill="#0B1220" stroke="#60A5FA" stroke-opacity=".6"/><text class="p1-mono" x="56" y="61" text-anchor="middle" font-size="10.5" fill="#F1F5F9">IMU</text>
+        <rect x="30" y="136" width="60" height="34" rx="5" fill="#0B1220" stroke="#60A5FA" stroke-opacity=".6"/><text class="p1-mono" x="60" y="157" text-anchor="middle" font-size="10.5" fill="#F1F5F9">CHG</text>
+        <rect x="272" y="36" width="56" height="32" rx="5" fill="#0B1220" stroke="#60A5FA" stroke-opacity=".6"/><text class="p1-mono" x="300" y="56" text-anchor="middle" font-size="10.5" fill="#F1F5F9">M1</text>
+        <rect x="272" y="134" width="56" height="32" rx="5" fill="#0B1220" stroke="#60A5FA" stroke-opacity=".6"/><text class="p1-mono" x="300" y="154" text-anchor="middle" font-size="10.5" fill="#F1F5F9">M2</text>
+        <circle r="4" fill="#F1F5F9" filter="url(#p1-glowf)"><animateMotion dur="2.8s" repeatCount="indefinite" path="M224 82 H262 V52 H272"/></circle>
+        <circle r="4" fill="#F1F5F9" filter="url(#p1-glowf)"><animateMotion dur="3.4s" begin="1s" repeatCount="indefinite" path="M136 82 H96 V58 H82"/></circle>
+        <text class="p1-mono" x="0" y="246" font-size="10.5" letter-spacing="1.5" fill="#94A3B8">CHIP-DOWN · IMU · 2 MOTEURS 12 V À CODEURS</text>
+      </g>
+    </g></g>
+    <rect x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="#60A5FA" stroke-opacity=".2"/>
+    <rect class="p1-trace" style="animation-delay:0.0s" x=".5" y=".5" width="1199" height="369" rx="17.5" fill="none" stroke="url(#p1-trace)" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>
