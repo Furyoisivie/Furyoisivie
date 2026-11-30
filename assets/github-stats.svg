@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 374" width="1200" height="374" role="img" aria-labelledby="gs-title gs-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 436" width="1200" height="436" role="img" aria-labelledby="gs-title gs-desc">
   <title id="gs-title">Statistiques GitHub publiques de @Furyoisivie</title>
-  <desc id="gs-desc">dépôts publics 4, étoiles 3, commits · 12 mois 54, pull requests 5, issues 0, contribué à 0. Derniers dépôts publics : poinconneuse, Furyoisivie, trivial-robots, Cartouche_LaTeX.</desc>
+  <desc id="gs-desc">dépôts publics 5, étoiles 4, commits · 12 mois 55, pull requests 5, issues 0, contribué à 0. Derniers dépôts publics : IIOT, Furyoisivie, poinconneuse, trivial-robots, Cartouche_LaTeX.</desc>
   <defs>
     <linearGradient id="gs-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#070B14"/></linearGradient>
     <style>
@@ -8,21 +8,21 @@
       .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
     </style>
   </defs>
-  <rect x="8" y="8" width="1184" height="358" rx="18" fill="url(#gs-bg)" stroke="#1E3A6B"/>
+  <rect x="8" y="8" width="1184" height="420" rx="18" fill="url(#gs-bg)" stroke="#1E3A6B"/>
   <text class="m" x="56" y="58" font-size="11" letter-spacing="2.6" fill="#60A5FA">GITHUB EN BREF · DONNÉES PUBLIQUES</text>
   <text class="s" x="54" y="96" font-size="25" font-weight="300" fill="#F1F5F9">Ce que je publie, <tspan font-style="italic" fill="#BFDBFE">en chiffres</tspan>.</text>
   
     <g transform="translate(56,132)">
       <text class="m" font-size="10" letter-spacing="1.8" fill="#60A5FA">DÉPÔTS PUBLICS</text>
-      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">4</text>
+      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">5</text>
     </g>
     <g transform="translate(240,132)">
       <text class="m" font-size="10" letter-spacing="1.8" fill="#60A5FA">ÉTOILES</text>
-      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">3</text>
+      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">4</text>
     </g>
     <g transform="translate(424,132)">
       <text class="m" font-size="10" letter-spacing="1.8" fill="#60A5FA">COMMITS · 12 MOIS</text>
-      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">54</text>
+      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">55</text>
     </g>
     <g transform="translate(608,132)">
       <text class="m" font-size="10" letter-spacing="1.8" fill="#60A5FA">PULL REQUESTS</text>
@@ -40,11 +40,11 @@
   <text class="m" x="56" y="222" font-size="10" letter-spacing="1.8" fill="#60A5FA" dy="-4">DERNIERS DÉPÔTS PUBLICS</text>
     <g transform="translate(56,230)">
       <rect width="536" height="50" rx="10" fill="#0F1A2E" stroke="#1E3A6B"/>
-      <text class="m" x="16" y="21" font-size="13" fill="#BFDBFE">poinconneuse</text>
-      <text class="m" x="16" y="38" font-size="10" fill="#94A3B8">Poinçonneuse CNC : interface tactile Raspberry Pi, détection des yeux par cam…</text>
-      <circle cx="469.6" cy="17" r="4.5" fill="#3572A5"/>
-      <text class="m" x="520" y="21" font-size="10.5" text-anchor="end" fill="#94A3B8">Python</text>
-      
+      <text class="m" x="16" y="21" font-size="13" fill="#BFDBFE">IIOT</text>
+      <text class="m" x="16" y="38" font-size="10" fill="#94A3B8">—</text>
+      <circle cx="501.6" cy="17" r="4.5" fill="#555555"/>
+      <text class="m" x="520" y="21" font-size="10.5" text-anchor="end" fill="#94A3B8">C</text>
+      <text class="m" x="520" y="38" font-size="10" text-anchor="end" fill="#7DD3FC">★ 1</text>
     </g>
     <g transform="translate(608,230)">
       <rect width="536" height="50" rx="10" fill="#0F1A2E" stroke="#1E3A6B"/>
@@ -56,13 +56,21 @@
     </g>
     <g transform="translate(56,292)">
       <rect width="536" height="50" rx="10" fill="#0F1A2E" stroke="#1E3A6B"/>
+      <text class="m" x="16" y="21" font-size="13" fill="#BFDBFE">poinconneuse</text>
+      <text class="m" x="16" y="38" font-size="10" fill="#94A3B8">Poinçonneuse CNC : interface tactile Raspberry Pi, détection des yeux par cam…</text>
+      <circle cx="469.6" cy="17" r="4.5" fill="#3572A5"/>
+      <text class="m" x="520" y="21" font-size="10.5" text-anchor="end" fill="#94A3B8">Python</text>
+      
+    </g>
+    <g transform="translate(608,292)">
+      <rect width="536" height="50" rx="10" fill="#0F1A2E" stroke="#1E3A6B"/>
       <text class="m" x="16" y="21" font-size="13" fill="#BFDBFE">trivial-robots</text>
       <text class="m" x="16" y="38" font-size="10" fill="#94A3B8">Trivial Pursuit avec robots ESP32 pilotés depuis une tablette Android</text>
       <circle cx="444" cy="17" r="4.5" fill="#3178c6"/>
       <text class="m" x="520" y="21" font-size="10.5" text-anchor="end" fill="#94A3B8">TypeScript</text>
       <text class="m" x="520" y="38" font-size="10" text-anchor="end" fill="#7DD3FC">★ 2</text>
     </g>
-    <g transform="translate(608,292)">
+    <g transform="translate(56,354)">
       <rect width="536" height="50" rx="10" fill="#0F1A2E" stroke="#1E3A6B"/>
       <text class="m" x="16" y="21" font-size="13" fill="#BFDBFE">Cartouche_LaTeX</text>
       <text class="m" x="16" y="38" font-size="10" fill="#94A3B8">—</text>
