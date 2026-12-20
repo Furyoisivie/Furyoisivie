@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 436" width="1200" height="436" role="img" aria-labelledby="gs-title gs-desc">
   <title id="gs-title">Statistiques GitHub publiques de @Furyoisivie</title>
-  <desc id="gs-desc">dépôts publics 5, étoiles 4, commits · 12 mois 58, pull requests 7, issues 0, contribué à 0. Derniers dépôts publics : Furyoisivie, poinconneuse, IIOT, Cartouche_LaTeX, trivial-robots.</desc>
+  <desc id="gs-desc">dépôts publics 6, étoiles 4, commits · 12 mois 58, pull requests 8, issues 0, contribué à 1. Derniers dépôts publics : Furyoisivie, poinconneuse, IIOT, Cartouche_LaTeX, trivial-robots.</desc>
   <defs>
     <linearGradient id="gs-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#070B14"/></linearGradient>
     <style>
@@ -14,7 +14,7 @@
   
     <g transform="translate(56,132)">
       <text class="m" font-size="10" letter-spacing="1.8" fill="#60A5FA">DÉPÔTS PUBLICS</text>
-      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">5</text>
+      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">6</text>
     </g>
     <g transform="translate(240,132)">
       <text class="m" font-size="10" letter-spacing="1.8" fill="#60A5FA">ÉTOILES</text>
@@ -26,7 +26,7 @@
     </g>
     <g transform="translate(608,132)">
       <text class="m" font-size="10" letter-spacing="1.8" fill="#60A5FA">PULL REQUESTS</text>
-      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">7</text>
+      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">8</text>
     </g>
     <g transform="translate(792,132)">
       <text class="m" font-size="10" letter-spacing="1.8" fill="#60A5FA">ISSUES</text>
@@ -34,7 +34,7 @@
     </g>
     <g transform="translate(976,132)">
       <text class="m" font-size="10" letter-spacing="1.8" fill="#60A5FA">CONTRIBUÉ À</text>
-      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">0</text>
+      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">1</text>
     </g>
   <line x1="56" y1="204" x2="1144" y2="204" stroke="#1E3A6B"/>
   <text class="m" x="56" y="222" font-size="10" letter-spacing="1.8" fill="#60A5FA" dy="-4">DERNIERS DÉPÔTS PUBLICS</text>
