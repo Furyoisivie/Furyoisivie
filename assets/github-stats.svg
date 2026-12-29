@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 436" width="1200" height="436" role="img" aria-labelledby="gs-title gs-desc">
   <title id="gs-title">Statistiques GitHub publiques de @Furyoisivie</title>
-  <desc id="gs-desc">dépôts publics 6, étoiles 4, commits · 12 mois 59, pull requests 9, issues 0, contribué à 1. Derniers dépôts publics : Furyoisivie, poinconneuse, IIOT, Cartouche_LaTeX, trivial-robots.</desc>
+  <desc id="gs-desc">dépôts publics 6, étoiles 4, commits · 12 mois 60, pull requests 9, issues 0, contribué à 1. Derniers dépôts publics : Furyoisivie, poinconneuse, IIOT, Cartouche_LaTeX, trivial-robots.</desc>
   <defs>
     <linearGradient id="gs-bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#070B14"/></linearGradient>
     <style>
@@ -22,7 +22,7 @@
     </g>
     <g transform="translate(424,132)">
       <text class="m" font-size="10" letter-spacing="1.8" fill="#60A5FA">COMMITS · 12 MOIS</text>
-      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">59</text>
+      <text class="s" y="44" font-size="36" font-weight="300" fill="#F1F5F9">60</text>
     </g>
     <g transform="translate(608,132)">
       <text class="m" font-size="10" letter-spacing="1.8" fill="#60A5FA">PULL REQUESTS</text>
